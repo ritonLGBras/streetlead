@@ -1,0 +1,629 @@
+.watchlist-container {
+  padding-bottom: 80px;
+}
+
+/* ============================================
+   NEW HEADER DESIGN - Alerts Dashboard
+   ============================================ */
+
+.watchlist-header-card-new {
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  background: linear-gradient(135deg, #fff7ed 0%, #ffe4cc 100%);
+  border: 2px solid #ff9a56;
+}
+
+.watchlist-header-new {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.header-left {
+  flex: 1;
+  min-width: 300px;
+}
+
+.header-stats {
+  display: flex;
+  gap: 20px;
+}
+
+.stat-badge {
+  background: white;
+  border-radius: 12px;
+  padding: 20px 28px;
+  text-align: center;
+  min-width: 120px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.2s;
+}
+
+.stat-badge:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.stat-badge.alerts {
+  border: 2px solid #ff4d4f;
+}
+
+.stat-badge.prospects {
+  border: 2px solid #2D5F4F;
+}
+
+.stat-badge .stat-number {
+  font-size: 36px;
+  font-weight: 800;
+  color: #262626;
+  line-height: 1;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.stat-badge.alerts .stat-number {
+  color: #ff4d4f;
+}
+
+.stat-badge.prospects .stat-number {
+  color: #2D5F4F;
+}
+
+.stat-badge .stat-label {
+  font-size: 13px;
+  color: #8c8c8c;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* ============================================
+   ALERT FILTERS
+   ============================================ */
+
+.urgence-view {
+  margin-top: 20px;
+}
+
+.alert-filters {
+  margin-bottom: 24px;
+  padding: 16px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.alert-filters .ant-btn {
+  height: 40px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 8px;
+}
+
+/* ============================================
+   ALERT CARDS
+   ============================================ */
+
+.alerts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.alert-card {
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(255, 77, 79, 0.15);
+  border: 2px solid #ff7875;
+  transition: all 0.3s ease;
+  cursor: auto;
+}
+
+.alert-card:hover {
+  box-shadow: 0 6px 24px rgba(255, 77, 79, 0.25);
+  transform: translateY(-2px);
+  border-color: #ff4d4f;
+}
+
+/* Alert Header */
+.alert-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 16px;
+  border-bottom: 2px solid #ffe7e7;
+  margin-bottom: 16px;
+}
+
+.alert-icon-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.alert-icon-badge {
+  font-size: 36px;
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #fff7e6 0%, #ffe7ba 100%);
+  border-radius: 12px;
+  border: 2px solid #ffa940;
+}
+
+.alert-title {
+  font-size: 20px;
+  font-weight: 800;
+  color: #ff4d4f;
+  margin: 0;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.alert-status-badge {
+  font-size: 13px;
+  font-weight: 700;
+  padding: 6px 16px;
+  border-radius: 6px;
+}
+
+/* Prospect Info in Alert */
+.alert-prospect-info {
+  margin-bottom: 16px;
+}
+
+.prospect-name-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: all 0.2s;
+}
+
+.prospect-name-row:hover {
+  opacity: 0.8;
+}
+
+.prospect-name-link {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1890ff;
+  margin: 0;
+  text-decoration: underline;
+  text-decoration-style: dashed;
+}
+
+.prospect-rating {
+  font-size: 15px;
+  color: #fa8c16;
+  font-weight: 600;
+}
+
+/* Alert Sections */
+.alert-section {
+  margin-bottom: 16px;
+  padding: 16px;
+  background: #fafafa;
+  border-radius: 8px;
+  border-left: 4px solid #ff9a56;
+}
+
+.section-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #8c8c8c;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.section-content {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #262626;
+}
+
+.source-text {
+  margin: 0 0 4px 0;
+  font-weight: 500;
+  color: #262626;
+}
+
+.source-origin {
+  margin: 0;
+  color: #8c8c8c;
+  font-style: italic;
+}
+
+.opportunity-content {
+  font-weight: 600;
+  color: #2D5F4F;
+  background: #f6ffed;
+  padding: 12px;
+  border-radius: 6px;
+  border-left: 4px solid #52c41a;
+}
+
+/* Alert Actions */
+.alert-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.action-button {
+  height: 44px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: all 0.2s;
+}
+
+.call-button {
+  background: linear-gradient(135deg, #52c41a 0%, #389e0d 100%);
+  border: none;
+  color: white;
+}
+
+.call-button:hover:not(:disabled) {
+  background: linear-gradient(135deg, #389e0d 0%, #237804 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(82, 196, 26, 0.3);
+}
+
+.visit-button {
+  background: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
+  color: white;
+  border: none;
+}
+
+.visit-button:hover:not(:disabled) {
+  background: linear-gradient(135deg, #096dd9 0%, #0050b3 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(24, 144, 255, 0.3);
+}
+
+.more-button {
+  background: white;
+  border: 2px solid #d9d9d9;
+}
+
+.more-button:hover {
+  border-color: #ff9a56;
+  color: #ff9a56;
+}
+
+/* Alert Timestamp */
+.alert-timestamp {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid #f0f0f0;
+  font-size: 12px;
+  color: #8c8c8c;
+  text-align: right;
+}
+
+/* ============================================
+   VUE GESTION - MANAGEMENT TABLE
+   ============================================ */
+
+.gestion-view {
+  margin-top: 20px;
+}
+
+.gestion-header {
+  margin-bottom: 20px;
+  padding: 16px 20px;
+  background: #f0f5ff;
+  border-radius: 8px;
+  border-left: 4px solid #1890ff;
+}
+
+.management-table {
+  margin-top: 20px;
+}
+
+.management-table .ant-table-thead > tr > th {
+  background: linear-gradient(135deg, #fafafa 0%, #f5f5f5 100%);
+  font-weight: 700;
+  font-size: 13px;
+  text-transform: uppercase;
+  color: #262626;
+  letter-spacing: 0.5px;
+}
+
+.management-table .ant-table-tbody > tr {
+  transition: all 0.2s;
+}
+
+.management-table .ant-table-tbody > tr:hover {
+  background: #fff7e6;
+}
+
+.table-prospect-name {
+  font-size: 16px;
+  font-weight: 700;
+  color: #262626;
+  margin-bottom: 4px;
+}
+
+.table-prospect-address {
+  font-size: 13px;
+  color: #8c8c8c;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+@media (max-width: 768px) {
+  .watchlist-header-new {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .header-stats {
+    width: 100%;
+    justify-content: space-around;
+  }
+
+  .stat-badge {
+    flex: 1;
+    min-width: auto;
+    padding: 16px 20px;
+  }
+
+  .stat-badge .stat-number {
+    font-size: 28px;
+  }
+
+  .stat-badge .stat-label {
+    font-size: 11px;
+  }
+
+  .alert-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .alert-icon-badge {
+    width: 48px;
+    height: 48px;
+    font-size: 28px;
+  }
+
+  .alert-title {
+    font-size: 16px;
+  }
+
+  .alert-actions {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .action-button {
+    width: 100%;
+  }
+
+  .alert-filters {
+    overflow-x: auto;
+  }
+
+  .alert-filters .ant-space {
+    flex-wrap: nowrap;
+  }
+
+  .management-table {
+    overflow-x: auto;
+  }
+}
+
+@media (max-width: 576px) {
+  .header-left h2 {
+    font-size: 20px;
+  }
+
+  .header-left p {
+    font-size: 13px;
+  }
+
+  .header-stats {
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+  }
+
+  .stat-badge {
+    width: 100%;
+  }
+
+  .alert-icon-title {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .prospect-name-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .alert-section {
+    padding: 12px;
+  }
+
+  .section-content {
+    font-size: 14px;
+  }
+}
+
+/* ============================================
+   OLD STYLES (Keep for backwards compatibility)
+   ============================================ */
+
+.watchlist-header-card {
+  margin-bottom: 16px;
+}
+
+.watchlist-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.watchlist-title-section {
+  flex: 1;
+  min-width: 250px;
+}
+
+.watchlist-stats {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 80px;
+}
+
+.stat-number {
+  font-size: 24px;
+  font-weight: 600;
+  color: #262626;
+}
+
+.stat-label {
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.upgrade-prompt {
+  margin-top: 16px;
+  padding: 12px;
+  background: #fff7e6;
+  border: 1px solid #ffd591;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+}
+
+.watchlist-prospects {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.watchlist-card {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.watchlist-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.watchlist-card.has-signals {
+  border-left: 4px solid #ff4d4f;
+}
+
+.watchlist-card-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.prospect-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.prospect-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.prospect-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+}
+
+.prospect-name {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.prospect-address {
+  color: #8c8c8c;
+  margin: 4px 0;
+  font-size: 14px;
+}
+
+.prospect-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.signals-section {
+  margin-top: 12px;
+  padding: 12px;
+  background: #fafafa;
+  border-radius: 8px;
+}
+
+.signals-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.signals-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.signal-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.no-signals {
+  margin-top: 12px;
+  padding: 8px 12px;
+  background: #fafafa;
+  border-radius: 6px;
+}
+
+.prospect-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-end;
+}

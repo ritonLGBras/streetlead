@@ -1,0 +1,68 @@
+.onboarding-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px 0;
+}
+
+.onboarding-steps {
+  margin-bottom: 24px;
+}
+
+.onboarding-card {
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.form-step {
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.step-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #262626;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.next-button,
+.finish-button {
+  background: #2D5F4F;
+  border: none;
+  height: 48px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+}
+
+.next-button:hover,
+.finish-button:hover {
+  background: #1f4537;
+}
+
+.ant-upload-picture-card-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.ant-upload.ant-upload-select-picture-card {
+  width: 150px;
+  height: 150px;
+  border-radius: 12px;
+  border: 2px dashed #2D5F4F;
+}
+
+.ant-upload.ant-upload-select-picture-card:hover {
+  border-color: #1f4537;
+}

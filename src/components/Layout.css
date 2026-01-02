@@ -1,0 +1,72 @@
+.app-layout {
+  min-height: 100vh;
+  background: #FBF7F0;
+}
+
+.app-header {
+  background: #2D5F4F;
+  padding: 0 16px;
+  box-shadow: 0 2px 8px rgba(45, 95, 79, 0.15);
+  position: fixed;
+  width: 100%;
+  z-index: 1000;
+  height: 56px;
+  line-height: 56px;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 768px;
+  margin: 0 auto;
+}
+
+.back-button {
+  font-size: 20px;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.back-button:hover {
+  transform: translateX(-2px);
+}
+
+.header-title {
+  color: white;
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  flex: 1;
+}
+
+.products-button {
+  color: white !important;
+  font-size: 20px;
+  height: 40px;
+  width: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.products-button:hover {
+  background: rgba(255, 255, 255, 0.1) !important;
+}
+
+.app-content {
+  margin-top: 56px;
+  padding: 16px;
+  max-width: 768px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+}
+
+/* Mobile optimizations */
+@media (max-width: 768px) {
+  .app-content {
+    padding: 12px;
+  }
+}

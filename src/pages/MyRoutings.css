@@ -1,0 +1,106 @@
+.my-routings-container {
+  padding-bottom: 20px;
+}
+
+.routings-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.routing-item-card {
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s;
+}
+
+.routing-item-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  transform: translateY(-2px);
+}
+
+.routing-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.routing-item-info {
+  flex: 1;
+}
+
+.routing-item-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #262626;
+  margin: 0 0 4px 0;
+}
+
+.routing-item-meta {
+  font-size: 14px;
+  color: #595959;
+  margin: 0 0 4px 0;
+}
+
+.routing-item-date {
+  font-size: 13px;
+  color: #8c8c8c;
+  margin: 0;
+}
+
+.status-tag {
+  font-weight: 600;
+  padding: 4px 12px;
+}
+
+.starting-point {
+  font-size: 14px;
+  color: #595959;
+  margin: 0 0 12px 0;
+  padding: 8px 12px;
+  background: #fafafa;
+  border-radius: 8px;
+}
+
+.progress-section {
+  margin-top: 12px;
+}
+
+.progress-stats {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #595959;
+}
+
+.conversion-stat {
+  color: #52c41a;
+  font-weight: 600;
+}
+
+.add-routing-button {
+  height: 48px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  background: #2D5F4F;
+  border: none;
+}
+
+.add-routing-button:hover {
+  background: #1f4537;
+}
+
+.empty-card {
+  border-radius: 12px;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.empty-hint {
+  color: #8c8c8c;
+  margin: 8px 0 16px 0;
+}
